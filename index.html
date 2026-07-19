@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignalDéchets — Signalez les dépôts sauvages en 30 secondes</title>
+  <meta name="description" content="Une photo suffit : votre signalement part à la mairie avec sa position GPS exacte. Application gratuite, disponible en Île-de-France.">
+  <meta name="theme-color" content="#0E7A4A">
+  <meta property="og:title" content="SignalDéchets — Un dépôt sauvage ? Signalé en 30 secondes.">
+  <meta property="og:description" content="Photo, position GPS, envoi à la mairie. Gratuit, en Île-de-France.">
+  <link rel="icon" type="image/png" href="assets/logo-icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ══════════════ NAVIGATION ══════════════ -->
+  <header class="topbar" id="haut">
+    <div class="topbar__inner">
+      <a class="brand" href="#haut" aria-label="SignalDéchets — retour en haut">
+        <img class="brand__logo" src="assets/logo.png" alt="SignalDéchets.fr" width="1345" height="451">
+      </a>
+
+      <nav class="mainnav" id="mainnav" aria-label="Navigation principale">
+        <a class="mainnav__link" href="#comment">Comment ça marche</a>
+        <a class="mainnav__link" href="#mairies">Pour les mairies</a>
+        <a class="mainnav__link" href="#avis">Avis</a>
+        <a class="mainnav__link" href="#faq">FAQ</a>
+        <a class="btn btn--vert btn--nav" href="#telecharger">Télécharger l'app</a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ══════════════ HÉROS ══════════════ -->
+    <section class="hero" id="telecharger" aria-labelledby="hero-titre">
+      <div class="hero__inner">
+        <div class="hero__texte reveal">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Île-de-France · 12 communes partenaires</p>
+
+          <h1 class="hero__titre" id="hero-titre">Un dépôt sauvage&nbsp;?<br>Signalé en <span class="souligne">30&nbsp;secondes</span>.</h1>
+
+          <p class="hero__sous-titre">Une photo suffit&nbsp;: votre signalement part à votre mairie
+          avec sa position GPS exacte. Les équipes de terrain s'en occupent,
+          vous êtes prévenu quand c'est nettoyé.</p>
+
+          <div class="hero__cta">
+            <a class="btn btn--vert" href="#telecharger">Télécharger l'application
+              <svg class="btn__fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--contour" href="#contact">Équiper ma commune</a>
+          </div>
+
+          <p class="hero__gratuit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            100&nbsp;% gratuit pour les habitants — sans compte, sans publicité.
+          </p>
+        </div>
+
+        <!-- Mockup téléphone : l'app en situation -->
+        <div class="hero__visuel reveal" style="--d:.15s">
+          <div class="tel" role="img" aria-label="Aperçu de l'application : un signalement prêt à être envoyé à la mairie">
+            <span class="tel__encoche" aria-hidden="true"></span>
+            <div class="tel__ecran" aria-hidden="true">
+              <div class="app__barre">
+                <span class="app__heure">09:41</span>
+                <span class="app__statut"><i></i><i></i><i></i></span>
+              </div>
+              <div class="app__entete">
+                <span class="app__retour">‹</span>
+                <span class="app__titre">Nouveau signalement</span>
+              </div>
+              <div class="app__photo">
+                <svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.4"/></svg>
+                <span class="app__photo-nom">IMG_2047.jpg</span>
+                <span class="app__photo-ok">✓ Photo ajoutée</span>
+              </div>
+              <p class="app__label">Catégorie</p>
+              <div class="app__chips">
+                <span class="app__chip app__chip--actif">Encombrants</span>
+                <span class="app__chip">Gravats</span>
+                <span class="app__chip">Ordures</span>
+              </div>
+              <p class="app__label">Position</p>
+              <div class="app__carte">
+                <span class="app__pin">
+                  <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7Z"/><circle cx="12" cy="9" r="2.6" fill="#fff" stroke="none"/></svg>
+                </span>
+                <span class="app__adresse">12 rue des Lilas, Montreuil</span>
+              </div>
+              <div class="app__bouton">Envoyer à la mairie</div>
+              <span class="app__barre-accueil"></span>
+            </div>
+          </div>
+          <div class="tel__badge" aria-hidden="true">
+            <span class="tel__badge-icone">
+              <svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="tel__badge-texte"><strong>Transmis à la mairie</strong><small>il y a 12 secondes</small></span>
+          </div>
+          <div class="tel__badge tel__badge--haut" aria-hidden="true">
+            <span class="tel__badge-icone tel__badge-icone--cloche">
+              <svg viewBox="0 0 24 24"><path d="M6 9.5a6 6 0 0 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13.5 6 9.5ZM10.2 18.5a2 2 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="tel__badge-texte"><strong>Dépôt enlevé</strong><small>notification · rue des Lilas</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ COMMUNES ══════════════ -->
+    <section class="communes" aria-label="Communes partenaires">
+      <div class="communes__inner">
+        <p class="communes__titre">Ils nettoient déjà avec SignalDéchets</p>
+        <div class="communes__defile">
+          <ul class="communes__liste">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Montreuil</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Bagnolet</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Pantin</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Rosny-sous-Bois</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Noisy-le-Sec</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Fontenay</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Les Lilas</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Romainville</li>
+          </ul>
+          <ul class="communes__liste" aria-hidden="true">
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Montreuil</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Bagnolet</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Pantin</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Rosny-sous-Bois</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Noisy-le-Sec</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Fontenay</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Les Lilas</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9.5L12 4l7 5.5V21M9.5 21v-5h5v5"/></svg>Romainville</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ COMMENT ÇA MARCHE ══════════════ -->
+    <section class="section section--doux" id="comment" aria-labelledby="comment-titre">
+      <div class="section__inner">
+        <header class="section__entete reveal">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Comment ça marche</p>
+          <h2 class="section__titre" id="comment-titre">Trois gestes, pas un de plus</h2>
+          <p class="section__sous-titre">Le temps de poser un sac au sol, votre signalement
+          est déjà sur le bureau des services techniques.</p>
+        </header>
+
+        <ol class="gestes">
+          <li class="geste reveal">
+            <span class="geste__numero" aria-hidden="true">1</span>
+            <span class="geste__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.4"/></svg>
+            </span>
+            <h3 class="geste__titre">Prenez une photo</h3>
+            <p class="geste__texte">Ouvrez l'app, cadrez le dépôt, déclenchez.
+            La photo sert de preuve aux équipes.</p>
+          </li>
+          <li class="geste reveal" style="--d:.1s">
+            <span class="geste__numero" aria-hidden="true">2</span>
+            <span class="geste__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7Z"/><circle cx="12" cy="9" r="2.6"/></svg>
+            </span>
+            <h3 class="geste__titre">La position se remplit seule</h3>
+            <p class="geste__texte">Le GPS localise le dépôt au mètre près.
+            Vous pouvez ajuster le point sur la carte si besoin.</p>
+          </li>
+          <li class="geste reveal" style="--d:.2s">
+            <span class="geste__numero" aria-hidden="true">3</span>
+            <span class="geste__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-7 18-3.5-7.5L3 10Z" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="geste__titre">Envoyez, c'est parti</h3>
+            <p class="geste__texte">Le signalement arrive à la bonne mairie,
+            automatiquement. Vous êtes prévenu quand c'est pris en charge.</p>
+          </li>
+        </ol>
+
+        <div class="impact reveal">
+          <div class="impact__item">
+            <span class="impact__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z" stroke-linejoin="round"/></svg></span>
+            <strong data-compteur data-cible="30" data-prefixe="&lt;&thinsp;" data-suffixe="&thinsp;s">&lt;&thinsp;30&thinsp;s</strong>
+            <span>pour signaler</span>
+          </div>
+          <div class="impact__item">
+            <span class="impact__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.6 2.6L16.5 9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <strong data-compteur data-cible="4500">4 500</strong>
+            <span>dépôts traités</span>
+          </div>
+          <div class="impact__item">
+            <span class="impact__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5h11v7.5H3zM14 10.5h3.6l2.9 2.8V15H14z" stroke-linejoin="round"/><circle cx="7.2" cy="17.6" r="1.7"/><circle cx="16.8" cy="17.6" r="1.7"/></svg></span>
+            <strong data-compteur data-cible="72" data-suffixe="&thinsp;h">72&thinsp;h</strong>
+            <span>délai moyen d'enlèvement</span>
+          </div>
+          <div class="impact__item">
+            <span class="impact__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 3.3c0 5.4-7.5 10-7.5 10Z" stroke-linejoin="round"/></svg></span>
+            <strong data-compteur data-cible="0" data-suffixe="&thinsp;€">0&thinsp;€</strong>
+            <span>pour les habitants</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ POUR LES MAIRIES ══════════════ -->
+    <section class="section" id="mairies" aria-labelledby="mairies-titre">
+      <div class="section__inner">
+        <div class="duo">
+          <div class="duo__visuel reveal">
+            <div class="tableau" role="img" aria-label="Aperçu du tableau de bord mairie : la liste des signalements et leur statut">
+              <div class="tableau__chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="tableau__entete">
+                <span class="tableau__titre">Signalements — Montreuil</span>
+                <span class="tableau__periode">Cette semaine</span>
+              </div>
+              <ul class="tableau__lignes" aria-hidden="true">
+                <li><span class="tableau__adresse">12 rue des Lilas</span><span class="tableau__cat">Encombrants</span><span class="statut statut--nouveau">Nouveau</span></li>
+                <li><span class="tableau__adresse">Angle av. Pasteur</span><span class="tableau__cat">Gravats</span><span class="statut statut--encours">Assigné</span></li>
+                <li><span class="tableau__adresse">Parc des Beaumonts</span><span class="tableau__cat">Ordures</span><span class="statut statut--encours">En cours</span></li>
+                <li><span class="tableau__adresse">7 rue de la Mare</span><span class="tableau__cat">Encombrants</span><span class="statut statut--fait">Nettoyé</span></li>
+                <li><span class="tableau__adresse">Place du Marché</span><span class="tableau__cat">Dépôt vert</span><span class="statut statut--fait">Nettoyé</span></li>
+              </ul>
+              <p class="tableau__pied" aria-hidden="true"><span>34 dépôts nettoyés ce mois</span><span>Exporter (CSV)</span></p>
+            </div>
+          </div>
+          <div class="duo__texte reveal" style="--d:.12s">
+            <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Pour les mairies</p>
+            <h2 class="section__titre" id="mairies-titre">Des faits précis, pas des on-dit</h2>
+            <p class="section__sous-titre">Chaque signalement arrive avec photo, catégorie et
+            coordonnées GPS dans un tableau de bord unique. Vos services trient,
+            assignent aux agents et clôturent — l'habitant est prévenu automatiquement.</p>
+            <ul class="liste-verte">
+              <li>Tableau de bord de tous les signalements</li>
+              <li>Coordonnées GPS précises au mètre</li>
+              <li>Suivi des interventions de A à Z</li>
+            </ul>
+            <a class="btn btn--vert" href="#contact">Équiper ma commune
+              <svg class="btn__fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ POUR LES AGENTS ══════════════ -->
+    <section class="section section--doux" aria-labelledby="agents-titre">
+      <div class="section__inner">
+        <div class="duo duo--inverse">
+          <div class="duo__texte reveal">
+            <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Pour les agents de terrain</p>
+            <h2 class="section__titre" id="agents-titre">La tournée du jour, dans la poche</h2>
+            <p class="section__sous-titre">Les agents partent avec la liste des interventions,
+            l'itinéraire GPS et la photo de chaque dépôt. Interface simple,
+            gros boutons — pensée pour être utilisée gants aux mains.</p>
+            <ul class="liste-verte">
+              <li>Liste d'interventions du jour</li>
+              <li>Itinéraire GPS intégré</li>
+              <li>Clôture en un geste, photo à l'appui</li>
+            </ul>
+          </div>
+          <div class="duo__visuel reveal" style="--d:.12s">
+            <div class="tournee" role="img" aria-label="Aperçu de l'application agent : la tournée du jour avec trois interventions">
+              <p class="tournee__titre">Ma tournée <span>· mardi 21 juil.</span></p>
+              <ul class="tournee__liste" aria-hidden="true">
+                <li>
+                  <span class="tournee__pin">1</span>
+                  <span class="tournee__infos"><strong>12 rue des Lilas</strong><small>Encombrants · à 400 m</small></span>
+                  <span class="tournee__aller">Y aller</span>
+                </li>
+                <li>
+                  <span class="tournee__pin">2</span>
+                  <span class="tournee__infos"><strong>Angle av. Pasteur</strong><small>Gravats · à 1,1 km</small></span>
+                  <span class="tournee__aller">Y aller</span>
+                </li>
+                <li class="tournee__faite">
+                  <span class="tournee__pin">✓</span>
+                  <span class="tournee__infos"><strong>Parc des Beaumonts</strong><small>Nettoyé à 08:52</small></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FONCTIONNALITÉS ══════════════ -->
+    <section class="section" aria-labelledby="fonctions-titre">
+      <div class="section__inner">
+        <header class="section__entete reveal">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Fonctionnalités</p>
+          <h2 class="section__titre" id="fonctions-titre">Pensée pour le terrain</h2>
+          <p class="section__sous-titre">Tout ce qu'il faut pour qu'un signalement devienne
+          une intervention. Rien de plus.</p>
+        </header>
+        <ul class="fonctions">
+          <li class="fonction reveal">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.4"/></svg></span>
+            <div><h3>Photo obligatoire</h3><p>Pas de photo, pas d'envoi : chaque signalement embarque sa preuve.</p></div>
+          </li>
+          <li class="fonction reveal" style="--d:.06s">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7Z"/><circle cx="12" cy="9" r="2.6"/></svg></span>
+            <div><h3>Géolocalisation précise</h3><p>Position au mètre près, ajustable sur la carte avant l'envoi.</p></div>
+          </li>
+          <li class="fonction reveal" style="--d:.12s">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-7 18-3.5-7.5L3 10Z" stroke-linejoin="round"/></svg></span>
+            <div><h3>Envoi automatique</h3><p>Le signalement route vers la bonne mairie, sans chercher le bon guichet.</p></div>
+          </li>
+          <li class="fonction reveal" style="--d:.18s">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M8.5 8.7A8.9 8.9 0 0 0 3.3 11m3.4 3.3a5.3 5.3 0 0 1 4-1.8c.5 0 1 .06 1.5.2M20.7 11a8.9 8.9 0 0 0-3.4-2.1M12 18.5h.01" stroke-linecap="round"/></svg></span>
+            <div><h3>Mode hors connexion</h3><p>Pas de réseau ? L'envoi part tout seul dès que la connexion revient.</p></div>
+          </li>
+          <li class="fonction reveal" style="--d:.24s">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12.5 12 21l8.5-8.5L12 4 3.5 12.5Z" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="1.6"/></svg></span>
+            <div><h3>Catégories de déchets</h3><p>Encombrants, gravats, dangereux, vert : chaque type part au bon service.</p></div>
+          </li>
+          <li class="fonction reveal" style="--d:.3s">
+            <span class="fonction__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 5.5v5.2c0 4.4 3 8 7 9.8 4-1.8 7-5.4 7-9.8V5.5L12 3Z" stroke-linejoin="round"/><path d="m9 11.8 2.2 2.2L15.5 9.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3>RGPD &amp; confidentialité</h3><p>Données minimales, hébergées en France, jamais revendues.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══════════════ AVIS ══════════════ -->
+    <section class="section section--doux" id="avis" aria-labelledby="avis-titre">
+      <div class="section__inner">
+        <header class="section__entete reveal">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Témoignages</p>
+          <h2 class="section__titre" id="avis-titre">Ils s'en servent déjà</h2>
+          <p class="section__sous-titre">Habitants, élus, agents — les premiers retours du terrain.</p>
+        </header>
+        <ul class="avis">
+          <li class="temoin reveal">
+            <span class="temoin__etoiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <p class="temoin__texte">«&nbsp;Le matelas au coin de ma rue est resté trois semaines l'an dernier.
+            Cette fois j'ai fait une photo en allant au boulot&nbsp;: enlevé le surlendemain.&nbsp;»</p>
+            <footer class="temoin__pied">
+              <span class="temoin__avatar" aria-hidden="true">SL</span>
+              <span class="temoin__qui"><strong>Sonia L.</strong><small>Habitante, Montreuil</small></span>
+            </footer>
+          </li>
+          <li class="temoin reveal" style="--d:.1s">
+            <span class="temoin__etoiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <p class="temoin__texte">«&nbsp;Avant, on recevait des appels vagues — "vers la gare, je crois".
+            Maintenant on a la photo et le point GPS. Nos équipes ne cherchent plus, elles enlèvent.&nbsp;»</p>
+            <footer class="temoin__pied">
+              <span class="temoin__avatar" aria-hidden="true">KB</span>
+              <span class="temoin__qui"><strong>Karim B.</strong><small>Adjoint propreté, Bagnolet</small></span>
+            </footer>
+          </li>
+          <li class="temoin reveal" style="--d:.2s">
+            <span class="temoin__etoiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <p class="temoin__texte">«&nbsp;Ma tournée est prête le matin, triée par distance. Je clôture
+            sur place avec une photo, et l'habitant est prévenu. Simple.&nbsp;»</p>
+            <footer class="temoin__pied">
+              <span class="temoin__avatar" aria-hidden="true">DM</span>
+              <span class="temoin__qui"><strong>David M.</strong><small>Agent de terrain, Pantin</small></span>
+            </footer>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══════════════ FAQ ══════════════ -->
+    <section class="section" id="faq" aria-labelledby="faq-titre">
+      <div class="section__inner section__inner--etroit">
+        <header class="section__entete reveal">
+          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>FAQ</p>
+          <h2 class="section__titre" id="faq-titre">Questions fréquentes</h2>
+        </header>
+        <div class="faq reveal">
+          <details class="faq__item">
+            <summary>C'est vraiment gratuit&nbsp;?</summary>
+            <p>Oui, totalement, pour les habitants — sans compte premium ni publicité.
+            Le service est financé par l'abonnement des communes partenaires.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Ma commune n'est pas partenaire, ça sert à quoi&nbsp;?</summary>
+            <p>Votre signalement est conservé et transmis dès que la commune rejoint le service.
+            Vous pouvez aussi accélérer les choses&nbsp;: mentionnez SignalDéchets à votre mairie,
+            ou envoyez-nous son nom via le formulaire — on la contacte.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Que deviennent mes données&nbsp;?</summary>
+            <p>Le strict minimum est collecté (photo, position, e-mail si vous voulez être notifié).
+            Les données sont hébergées en France, jamais revendues, et supprimables sur simple demande,
+            conformément au RGPD.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Et s'il n'y a pas de réseau sur place&nbsp;?</summary>
+            <p>Le signalement est enregistré sur votre téléphone et part automatiquement
+            dès que la connexion revient. Vous n'avez rien à refaire.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CONTACT MAIRIES ══════════════ -->
+    <section class="section section--fin" id="contact" aria-labelledby="contact-titre">
+      <div class="section__inner">
+        <div class="panneau reveal">
+          <div class="panneau__texte">
+            <h2 class="panneau__titre" id="contact-titre">Votre commune n'est pas encore partenaire&nbsp;?</h2>
+            <p class="panneau__sous-titre">Mise en service en moins d'une semaine, formation des équipes
+            incluse, sans engagement la première année. Parlons-en.</p>
+            <ul class="liste-verte liste-verte--claire">
+              <li>Démonstration en visio ou sur site</li>
+              <li>Réponse sous 48&thinsp;h ouvrées</li>
+            </ul>
+          </div>
+
+          <form class="formulaire" id="form-contact" novalidate>
+            <div class="champ">
+              <label class="champ__label" for="f-commune">Votre commune<span class="champ__req" aria-hidden="true">*</span></label>
+              <input class="champ__input" id="f-commune" name="commune" type="text" autocomplete="address-level2" required placeholder="Ex. Montreuil (93)">
+            </div>
+            <div class="champ">
+              <label class="champ__label" for="f-nom">Votre nom<span class="champ__req" aria-hidden="true">*</span></label>
+              <input class="champ__input" id="f-nom" name="nom" type="text" autocomplete="name" required placeholder="Ex. Nadia Berrahal">
+            </div>
+            <div class="champ">
+              <label class="champ__label" for="f-email">E-mail professionnel<span class="champ__req" aria-hidden="true">*</span></label>
+              <input class="champ__input" id="f-email" name="email" type="email" autocomplete="email" required placeholder="prenom.nom@mairie.fr">
+            </div>
+            <div class="champ">
+              <label class="champ__label" for="f-message">Votre message <span class="champ__opt">(facultatif)</span></label>
+              <textarea class="champ__input champ__input--zone" id="f-message" name="message" rows="3" placeholder="Nombre d'habitants, points noirs récurrents…"></textarea>
+            </div>
+            <button class="btn btn--blanc btn--large" type="submit">Demander une démo
+              <svg class="btn__fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <div class="envoye" id="form-success" hidden>
+              <span class="envoye__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <p class="envoye__titre">Demande envoyée</p>
+              <p class="envoye__texte">Merci&nbsp;! Un membre de l'équipe revient vers vous
+              sous 48&thinsp;h ouvrées avec un créneau de démonstration.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════ PIED DE PAGE ══════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__marque">
+        <a class="brand brand--carte" href="#haut" aria-label="SignalDéchets — retour en haut">
+          <img class="brand__logo" src="assets/logo.png" alt="SignalDéchets.fr" width="1345" height="451">
+        </a>
+        <p class="footer__tagline">L'application citoyenne qui fait disparaître
+        les dépôts sauvages, une photo à la fois.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Liens de pied de page">
+        <p class="footer__col-titre">Produit</p>
+        <a href="#comment">Comment ça marche</a>
+        <a href="#mairies">Pour les mairies</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <nav class="footer__nav" aria-label="Liens légaux">
+        <p class="footer__col-titre">Légal</p>
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité (RGPD)</a>
+        <a href="#">Accessibilité</a>
+      </nav>
+      <div class="footer__nav">
+        <p class="footer__col-titre">Contact</p>
+        <a href="mailto:contact@signaldechets.fr">contact@signaldechets.fr</a>
+        <p class="footer__adresse">Île-de-France, France</p>
+      </div>
+    </div>
+    <div class="footer__meta">
+      <p>© 2026 SignalDéchets — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
