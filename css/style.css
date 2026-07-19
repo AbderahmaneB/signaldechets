@@ -364,46 +364,6 @@ html{ scrollbar-color:#C9D6CC var(--fond-doux); }
 .tel__badge-texte strong{ font-size:.85rem; }
 .tel__badge-texte small{ font-size:.72rem; color:var(--texte-3); }
 
-/* ── Bande communes (défilement) ──────────────────────────────────── */
-.communes{ border-block:1px solid var(--ligne); background:var(--fond); }
-.communes__inner{
-  max-width:var(--largeur); margin-inline:auto;
-  padding:1.4rem var(--gouttiere);
-  display:flex; align-items:center; gap:1.6rem;
-}
-.communes__titre{
-  font-size:.85rem; font-weight:700; color:var(--texte-3);
-  text-transform:uppercase; letter-spacing:.07em;
-  flex:none;
-}
-.communes__defile{
-  flex:1; min-width:0;
-  display:flex; overflow:hidden;
-  -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-.communes__liste{
-  flex:none; min-width:max-content;
-  display:flex; align-items:center; gap:2.4rem;
-  padding-right:2.4rem;
-  animation:communes-defile 30s linear infinite;
-}
-.communes__defile:hover .communes__liste{ animation-play-state:paused; }
-.communes__liste li{
-  display:inline-flex; align-items:center; gap:.5rem;
-  font-family:var(--font-titres); font-weight:600; font-size:1rem;
-  color:#7C8A80; white-space:nowrap;
-  transition:color .18s ease-out;
-}
-.communes__liste li:hover{ color:var(--vert-fonce); }
-.communes__liste svg{
-  width:1.05rem; height:1.05rem; flex:none;
-  fill:none; stroke:#9AA79E; stroke-width:1.8; stroke-linejoin:round;
-  transition:stroke .18s ease-out;
-}
-.communes__liste li:hover svg{ stroke:var(--vert); }
-@keyframes communes-defile{ to{ transform:translateX(-100%); } }
-
 /* ── Comment ça marche ────────────────────────────────────────────── */
 .gestes{
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
@@ -893,7 +853,6 @@ section[id]{ scroll-margin-top:4.6rem; }
 @media (max-width:640px){
   .hero__titre{ font-size:2.15rem; }
   .fonctions{ grid-template-columns:minmax(0,1fr); }
-  .communes__inner{ flex-direction:column; align-items:stretch; gap:.9rem; text-align:center; }
   .brand__logo{ height:2.35rem; }
   .tableau__cat{ display:none; }
   .tel{ transform:rotate(0deg); }
